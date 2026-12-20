@@ -1,0 +1,1 @@
+Giấy phép sử dụng không độc quyền (đề xuất của người bán). Người mua được sử dụng, chỉnh sửa và triển khai mã nguồn trên website riêng; không được bán lại hoặc phát tán mã nguồn nếu chưa được tác giả đồng ý. Không cấp quyền đối với tài sản bên thứ ba. Người bán cần xác nhận quyền sở hữu và điều khoản trước khi giao dịch.

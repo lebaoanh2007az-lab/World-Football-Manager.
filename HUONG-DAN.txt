@@ -1,0 +1,2 @@
+WORLD FOOTBALL MANAGER – COMMUNITY ALPHA 0.80
+Giải nén ZIP. Mở index.html bằng trình duyệt hoặc dùng hosting tĩnh HTTPS. GitHub Pages: tải các file lên kho riêng, Settings > Pages > main / root. Game lưu tiến trình cục bộ. Đăng nhập mạng xã hội chưa cấu hình. Bản Alpha có thể còn lỗi. Không bao gồm VIP. Kiểm tra trên thiết bị trước khi phát hành.
