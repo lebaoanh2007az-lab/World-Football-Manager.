@@ -65,5 +65,11 @@ function careerRecords(){let hist=s.history||[],all={};for(let season of [...his
   document.addEventListener('visibilitychange',heartbeat);
   document.addEventListener('click',()=>setTimeout(heartbeat,0));
 })();
+</script><script>
+(()=>{const key='tfuUpdateNotice080_20261220';try{if(localStorage.getItem(key))return}catch{}
+const d=document.createElement('dialog');d.setAttribute('aria-labelledby','tfuUpdateTitle');d.style.cssText='position:fixed;z-index:2147483647;width:min(420px,88vw);box-sizing:border-box;background:#172435;color:#fff;border:1px solid #45e0a4;border-radius:16px;padding:22px;text-align:center;box-shadow:0 12px 50px #0009';
+d.innerHTML='<h2 id="tfuUpdateTitle" style="color:#45e0a4;margin:0 0 16px">THÔNG BÁO CẬP NHẬT 0.80</h2><p style="line-height:1.6">Máy chủ sẽ có bản cập nhật mới 0.80. Vui lòng đóng trang web, mở lại và đăng nhập để có trải nghiệm tốt hơn.</p><p style="font-size:13px">Không cần xóa dữ liệu trình duyệt hoặc sự nghiệp.</p><button type="button" style="background:#45e0a4;color:#10251c;padding:12px 24px;border:0;border-radius:8px;font-weight:bold">Đã hiểu</button>';
+document.body.append(d);d.querySelector('button').onclick=()=>{try{localStorage.setItem(key,'1')}catch{}d.close();d.remove()};d.addEventListener('cancel',e=>e.preventDefault());d.showModal();
+})();
 </script></html>
 <!-- Retry Pages deployment 0.8 -->
